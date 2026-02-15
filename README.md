@@ -1,0 +1,1 @@
+# Artificial-intelligence-minor-project
